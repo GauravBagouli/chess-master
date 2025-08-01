@@ -15,3 +15,5 @@ struct Chess_MasterApp: App {
         }
     }
 }
+
+

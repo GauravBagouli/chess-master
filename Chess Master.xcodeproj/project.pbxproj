@@ -29,9 +29,33 @@
 		7A0862622E3CC81E00D2FE85 /* Chess MasterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Chess MasterUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7A0862962E3CCAC500D2FE85 /* Exceptions for "Chess Master" folder in "Chess Master" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/ChessPosition.swift,
+			);
+			target = 7A08624A2E3CC81C00D2FE85 /* Chess Master */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		7A08629D2E3CCAED00D2FE85 /* Exceptions for "Chess Master" folder in "Copy Bundle Resources" phase from "Chess Master" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 7A0862492E3CC81C00D2FE85 /* Resources */;
+			membershipExceptions = (
+				Models/ChessPosition.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7A08624D2E3CC81C00D2FE85 /* Chess Master */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7A0862962E3CCAC500D2FE85 /* Exceptions for "Chess Master" folder in "Chess Master" target */,
+				7A08629D2E3CCAED00D2FE85 /* Exceptions for "Chess Master" folder in "Copy Bundle Resources" phase from "Chess Master" target */,
+			);
 			path = "Chess Master";
 			sourceTree = "<group>";
 		};
